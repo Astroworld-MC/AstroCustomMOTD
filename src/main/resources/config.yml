@@ -1,0 +1,17 @@
+# AstroCustomMOTD Configuration
+# https://astroworldmc.com
+
+# List of MOTDs - one is randomly selected on each server list ping
+# Use \n for line breaks (2 lines max for Minecraft MOTD)
+# Supports & color codes and &#RRGGBB hex colors
+# Placeholders: %online% = online players, %max% = max players
+motds:
+  - "&a&lAstroworld &7- &fEconomy Survival\n&7%online%/%max% players online"
+  - "&b&lAstroworld &7- &fJoin the adventure!\n&eNew season now live!"
+  - "&#FFD700&lAstroworld &7- &fMCMMO &7| &fJobs &7| &fShops\n&7Join %online% players online!"
+
+# MOTD shown when maintenance mode is enabled
+maintenance-motd: "&c&l[MAINTENANCE] &fAstroworld\n&7We'll be back shortly!"
+
+# Toggle maintenance mode (also toggled with /motd maintenance)
+maintenance-enabled: false
